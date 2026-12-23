@@ -1,16 +1,35 @@
-## Hi there 👋
+# 你好，我是 YinPeng He 👋
 
-<!--
-**superstarandme/superstarandme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里记录我的学习、研究和一步步的成长。
 
-Here are some ideas to get you started:
+我正在把 GitHub 打造成一个长期积累的地方：学到的东西写下来，研究过的问题留下来，做过的小项目展示出来。慢慢来，但持续更新。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 正在学习
+
+- 如何更有效地学习和做研究
+- 如何把零散的知识整理成体系
+- 如何用 GitHub 记录和展示自己的成长
+
+## 🔍 研究方法
+
+我希望自己养成这样的习惯：
+
+1. 先把问题问清楚，不急着找支持某个结论的材料
+2. 优先看一手来源：官方文件、原始数据、论文和产品文档
+3. 重要说法至少交叉核对，追溯到原始证据
+4. 分清哪些是已证实事实、哪些是推断、哪些还不确定，并标注来源
+
+## 🗺️ 接下来想做的事
+
+- [ ] 建立自己的学习笔记体系
+- [ ] 每周写一篇研究笔记
+- [ ] 完成第一个可以展示的小项目
+- [ ] 定期复盘：学到了什么，哪里还可以做得更好
+
+## 📫 找到我
+
+- GitHub: [@superstarandme](https://github.com/superstarandme)
+
+---
+
+> 慢慢来，一步步充实。
