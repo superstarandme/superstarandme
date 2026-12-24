@@ -1,26 +1,25 @@
-# 你好，我是 YinPeng He 👋
+# 你好，我是尹鹏 👋
 
-这里记录我的学习、研究和一步步的成长。
+> 慢慢来，一步步充实。
 
-我正在把 GitHub 打造成一个长期积累的地方：学到的东西写下来，研究过的问题留下来，做过的小项目展示出来。慢慢来，但持续更新。
+## 🌱 我在关注什么
 
-## 🌱 正在学习
+- **学习科学**：怎样才能真正学会，而不是自以为学会
+- **AI 与学习**：让 AI 帮人思考得更清楚，而不是替人思考
+- **个人工具**：用小工具解决真实的小问题
 
-- 如何更有效地学习和做研究
-- 如何把零散的知识整理成体系
-- 如何用 GitHub 记录和展示自己的成长
+## 🛠️ 正在做的项目
 
-## 📚 我的仓库
-
-| 仓库 | 内容 |
+| 项目 | 做什么 |
 | --- | --- |
 | [learning-notes](https://github.com/superstarandme/learning-notes) | 学习与研究笔记：日常笔记、研究查证、定期复盘和笔记模板 |
-| [review-reminder](https://github.com/superstarandme/review-reminder) | 间隔复习提醒小工具：记录学过的主题，按第 2、7、30 天提醒自测 |
-| [agent-study-skills](https://github.com/superstarandme/agent-study-skills) | 教 coding agent 帮你真正学会的技能包：自测、间隔复习、研究查证、ROS 2 陪练 |
+| [review-reminder](https://github.com/superstarandme/review-reminder) | 间隔复习提醒小工具：记录学过的主题，按第 2、7、30 天提醒复习 |
+| [agent-study-skills](https://github.com/superstarandme/agent-study-skills) | 教 coding agent 帮你真正学会的技能包：自测、间隔复习、费曼讲解与来源核查 |
 
 ## ✍️ 最近写的
 
 - [如何有效地学习：自测与间隔复习](https://github.com/superstarandme/learning-notes/blob/main/research/how-to-learn-effectively.md)（2026-12-23）——证据最强的两个学习方法是自测和间隔复习，重读和划重点效果有限。
+- [刻意练习：一万小时是真的吗？](https://github.com/superstarandme/learning-notes/blob/main/research/deliberate-practice.md)
 
 ## 🔍 研究方法
 
