@@ -15,6 +15,8 @@
 | 仓库 | 内容 |
 | --- | --- |
 | [learning-notes](https://github.com/superstarandme/learning-notes) | 学习与研究笔记：日常笔记、研究查证、定期复盘和笔记模板 |
+| [review-reminder](https://github.com/superstarandme/review-reminder) | 间隔复习提醒小工具：记录学过的主题，按第 2、7、30 天提醒自测 |
+| [agent-study-skills](https://github.com/superstarandme/agent-study-skills) | 教 coding agent 帮你真正学会的技能包：自测、间隔复习、研究查证、ROS 2 陪练 |
 
 ## ✍️ 最近写的
 
@@ -34,7 +36,7 @@
 - [x] 建立自己的学习笔记体系
 - [x] 写下第一篇研究笔记
 - [ ] 每周写一篇研究笔记
-- [ ] 完成第一个可以展示的小项目
+- [x] 完成第一个可以展示的小项目
 - [ ] 定期复盘：学到了什么，哪里还可以做得更好
 
 ## 📫 找到我
